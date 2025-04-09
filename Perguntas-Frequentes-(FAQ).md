@@ -11,7 +11,7 @@
 ## 🛠️ Técnicas
 
 ### Q: Como instalo o Writerside?
-**R:** Veja nosso [guia de instalação](./Environment-Setup.md).
+**R:** Veja nosso [guia de instalação](https://github.com/mrpunkdasilva/learn-operating-system/wiki/Configura%C3%A7%C3%A3o-do-Ambiente#configura%C3%A7%C3%A3o-do-ambiente).
 
 ### Q: Posso contribuir sem conhecer Writerside?
 **R:** Sim! Você pode contribuir com conteúdo em Markdown.
@@ -27,7 +27,7 @@
 ## 💡 Contribuição
 
 ### Q: Como começar a contribuir?
-**R:** Veja nosso [guia de contribuição](./Contributing.md).
+**R:** Veja nosso [guia de contribuição](https://github.com/mrpunkdasilva/learn-operating-system/wiki/Guia-de-Contribui%C3%A7%C3%A3o#guia-de-contribui%C3%A7%C3%A3o).
 
 ### Q: Qual o processo de review?
 **R:** Pull Requests são revisados por mantenedores ativos.
