@@ -8,14 +8,6 @@ Bem-vindo à Wiki oficial do projeto Learn Operating System! 🚀
 
 Este é um guia punk sobre Sistemas Operacionais que usa analogias com Minecraft para tornar o aprendizado mais divertido e acessível.
 
-## 📚 Navegação Rápida
-
-- [Guia de Contribuição](./Contributing.md)
-- [Configuração do Ambiente](./Environment-Setup.md)
-- [Estilo de Escrita](./Writing-Style.md)
-- [FAQ](./FAQ.md)
-- [Roadmap](./Roadmap.md)
-
 ## 🎯 Links Importantes
 
 - [Documentação Online](https://mrpunkdasilva.github.io/learn-operating-system/sistemasoperacionais.html)
